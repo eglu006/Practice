@@ -1,0 +1,8 @@
+﻿Что проверял;Файлы внутри db.zip;Нужные поля;Что видно в данных
+Покупка без пробного периода;"db/orders.csv; db/users.csv";"status; trial; amount; user_id; trial_used_at";Оплаченные покупки и отметка о пробном периоде
+Покупка после пробного периода;"db/orders.csv; db/users.csv; db/product_trial.csv";"trial; status; created_at; duration_days";Сроки и доля покупок после пробного периода
+Долгие ожидания оплаты;db/orders.csv;"provider_id; trial; pre_payment; status; created_at";Статусы выбранной группы заказов
+Ошибки приложения;db/logs.zip;Текстовые *.log и *.txt;Три ошибки в случайной выборке из 60 архивов
+Лимит трафика;db/adv_view_history.csv, db/user_connection_logs_02_26.csv, db/user_connection_logs_03_04_26.csv, db/user_connection_logs_05_26.csv, db/user_connection_logs_06_26.csv, db/user_connection_logs_07_26.csv, db/user_connection_logs_08_26.csv, db/user_connection_logs_09_26.csv, db/db_structure/user_connection_logs.csv;user_id, created_at, node_id, subscribe_id;Просмотры рекламы и записи подключений. Счётчиков байт нет
+Срок на бесплатном тарифе;"db/product.csv; db/subscribe.csv";"product_id; amount; created_at; expired_time";Бесплатный тариф есть, но подписок product_id=1 в выгрузке нет
+Повторные аккаунты;"db/orders.csv; db/users.csv; db/devices.csv; db/advertising_ids.csv";"trial; user_id; ga4_client_id; device_identifier; id";"Повторные пробные покупки и доступные ID; надёжной связи между новыми аккаунтами нет"
